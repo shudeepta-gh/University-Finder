@@ -1,1 +1,5 @@
 # University-Finder
+
+University Finder is a web-based platform designed to help students easily search, compare, and choose universities from around the world. Many students face difficulties finding accurate information about universities, programs, tuition fees, scholarships, and campus opportunities in one place. University Finder solves this problem by bringing all essential university-related information together in a single, user-friendly website.
+The website allows users to explore universities based on location, ranking, programs offered, tuition costs, and employability rates. Students can read reviews from current or former students, view available scholarships, and even find campus job opportunities. Registered users can save their favorite universities, send messages, and share their experiences through reviews.
+University Finder also includes a verification system for alumni reviews to ensure authenticity and trustworthiness. Overall, the platform aims to support students in making informed decisions about their higher education by providing reliable data, real student feedback, and useful academic resources in a simple and organized way.
